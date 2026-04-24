@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+devserver.out.log
+devserver.err.log
+protein-meal-bar-desktop.png
+protein-meal-bar-mobile.png
